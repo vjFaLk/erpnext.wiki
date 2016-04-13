@@ -32,7 +32,7 @@ Contributing to ERPNext is not very different from the usual Pull Request workfl
 2. Make your changes
 3. Create and checkout a new branch for the changes you've made. `git checkout -b [branch-name]`
 4. Add and commit your changes
-5. If you have been working on sometime for a long time, you should rebase your branch with the main develop branch. `git pull upstream develop --rebase` where `upstream` is the remote name of the main repo
+5. If you have been working on sometime for a long time, you should [rebase](#glossary) your branch with the main develop branch. `git pull upstream develop --rebase` where `upstream` is the remote name of the main repo
 6. Now, push your changes to your fork. `git push origin [branch-name]`
 7. You should now be able to see your pushed branch on Github, now create a pull request against the branch that you want to merge to.
 8. Wait for us to review it
@@ -48,3 +48,9 @@ Contributing to ERPNext is not very different from the usual Pull Request workfl
 * You should rebase your branch with the branch you plan to make a PR to as often as you can. 
 * Your commit messages should be precise and explain exactly what the commit does. Same goes for the PR title.
 * When making a PR make sure that all your code is committed properly by checking the diffs.
+
+
+###Glossary
+
+* remote - A remote is a connection to a Github repo. You should have two remotes, one that points to your repo and one to ours. 
+* rebase - When you rebase a branch, you pull commits from your remote branch and move your commits on top of it. This allows you to update your branch with the latest changes without losing  your changes.
