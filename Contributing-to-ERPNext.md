@@ -30,12 +30,12 @@ Contributing to ERPNext is not very different from the usual Pull Request workfl
 
 1. Make sure you're in the right branch. **develop** for adding features and **hotfix** for urgent bug fixes
 2. Make your changes
-3. Checkout to a new branch specifically for the changes you've made. `git checkout -b [branch-name]`
-4. Make commit(s) your changes, and add a relevant commit message(s)  
+3. Create and checkout a new branch for the changes you've made. `git checkout -b [branch-name]`
+4. Add and commit your changes
 5. If you have been working on sometime for a long time, you should rebase your branch with the main develop branch. `git pull upstream develop --rebase` where `upstream` is the remote name of the main repo
 6. Now, push your changes to your fork. `git push origin [branch-name]`
 7. You should now be able to see your pushed branch on Github, now create a pull request against the branch that you want to merge to.
-8. Make sure to give a good title to your Pull Request along with adequate descriptions and screenshots (If necessary)
+8. Wait for us to review it
 
 ###Common Problems: 
 
@@ -46,5 +46,5 @@ Contributing to ERPNext is not very different from the usual Pull Request workfl
 ###Good practices: 
 
 * You should rebase your branch with the branch you plan to make a PR to as often as you can. 
-* Your commit messages should be precise and explain exactly what the commit does. Same goes for the PR message.
+* Your commit messages should be precise and explain exactly what the commit does. Same goes for the PR title.
 * When making a PR make sure that all your code is committed properly by checking the diffs.
