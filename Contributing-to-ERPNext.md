@@ -45,8 +45,8 @@ Contributing to ERPNext is not very different from the usual Pull Request workfl
 
 ###Good practices: 
 
-* You should rebase your branch with the branch you plan to make a PR to as often as you can. 
-* Your commit messages should be precise and explain exactly what the commit does. Same goes for the PR title.
+* You should rebase your branch with the branch you plan to make a Pull Request to as often as you can. 
+* Your commit messages should be Pull Requestecise and explain exactly what the commit does. Same goes for the Pull Request title.
 * When making a PR make sure that all your code is committed properly by checking the diffs.
 
 
