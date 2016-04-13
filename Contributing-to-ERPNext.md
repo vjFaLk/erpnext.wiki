@@ -22,18 +22,19 @@ Contributing to ERPNext is not very different from the usual Pull Request workfl
 ###Prerequisites : 
 
 * You need to know [Git and Github basics](https://try.github.io/levels/1/challenges/1)
-* You need to have a Fork of the ERPNext repository in your personal Github account 
+* You need to have a Fork of the [ERPNext repo](https://github.com/frappe/erpnext) in your personal Github account 
 * You need to add a [remote](#glossary) for your Forked repository. `git remote add origin [your-erpnext-repo-url]`
 
 
 ###The Process: 
 
-1. Make sure you're in the right branch. **develop** for adding features and **hotfix** for urgent bug fixes
+1. Make sure you're in the right branch. **develop** for adding features /  fixing issues and **hotfix** for urgent bug fixes
 2. Make your changes
 3. Create and checkout a new branch for the changes you've made. `git checkout -b [branch-name]`
-4. Add and commit your changes
+4. Add and commit your changes `git commit -am "[commit-message]"
 5. If you have been working on sometime for a long time, you should [rebase](#glossary) your branch with our develop branch. `git pull upstream develop --rebase` where `upstream` is the remote name of our repo
-6. Now, push your changes to your fork. `git push origin [branch-name]`
+6. Now, push your changes to your fork. `git push origin [branch-name]`   
+If you rebased your commits, you will have to [force push](http://vignette2.wikia.nocookie.net/starwars/images/e/ea/Yodapush.png/revision/latest?cb=20130205190454) `git push origin [branch-name] --force`
 7. You should now be able to see your pushed branch on Github, now create a pull request against the branch that you want to merge to.
 8. Wait for us to review it
 
@@ -48,6 +49,7 @@ Contributing to ERPNext is not very different from the usual Pull Request workfl
 * You should rebase your branch with the branch you plan to make a Pull Request to as often as you can. 
 * Your commit messages should be Pull Requestecise and explain exactly what the commit does. Same goes for the Pull Request title.
 * When making a PR make sure that all your code is committed properly by checking the diffs.
+* If you're working on different things at the same time, make sure you make separate branches for each.
 
 
 ###Glossary
